@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <title>State Bank of Salem - Your Trusted Banking Partner</title>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <a href="index.html">
+            <img src="./images/salem logo.png" alt="State Bank of Salem" />
+          </a>
+        </div>
+        
+        <div class="nav-toggle" id="navToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="loan/loan.html">Loans</a></li>
+          <li><a href="About/about.html">About Us</a></li>
+          <li><a href="services/services.html">Services</a></li>
+          <li><a href="features/features.html">Features</a></li>
+          <li><a href="contact/contact.html">Contact</a></li>
+        </ul>
+        
+        <div class="nav-actions">
+          <div class="search-box">
+            <input type="text" placeholder="Search..." id="searchInput" />
+            <i class="fas fa-search"></i>
+          </div>
+          <button class="btn-apply" onclick="openAccountModal()">Apply Now</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">Welcome To State Bank of Salem</h1>
+          <p class="hero-subtitle">Stay In Control Of Your <span class="highlight">Finances</span></p>
+          <p class="hero-description">Experience modern banking with competitive rates, instant services, and 24/7 support. Your financial journey starts here.</p>
+          
+          <div class="hero-buttons">
+            <button class="btn-primary" onclick="openAccountModal()">
+              <i class="fas fa-user-plus"></i> Create Account
+            </button>
+            <button class="btn-secondary" onclick="openBalanceModal()">
+              <i class="fas fa-wallet"></i> Check Balance
+            </button>
+          </div>
+          
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h3>500K+</h3>
+              <p>Happy Customers</p>
+            </div>
+            <div class="stat-item">
+              <h3>45+</h3>
+              <p>Branches</p>
+            </div>
+            <div class="stat-item">
+              <h3>38+</h3>
+              <p>Years of Trust</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Services Section -->
+    <section class="quick-services">
+      <div class="container">
+        <h2 class="section-title">Quick Banking Services</h2>
+        <p class="section-subtitle">Access your banking needs in just a few clicks</p>
+        
+        <div class="services-grid">
+          <div class="service-card" onclick="handleServiceClick('transfer')">
+            <div class="service-icon">
+              <img src="./images/Vector (2).png" alt="Money Transfer" />
+            </div>
+            <h3>Money Transfer</h3>
+            <p>Instant transfers to any bank account</p>
+            <a href="#" class="service-link">Transfer Now <i class="fas fa-arrow-right"></i></a>
+          </div>
+          
+          <div class="service-card" onclick="handleServiceClick('withdrawal')">
+            <div class="service-icon">
+              <img src="./images/Vector (4).png" alt="Withdrawal" />
+            </div>
+            <h3>Withdrawal</h3>
+            <p>Easy cash withdrawal from ATMs</p>
+            <a href="#" class="service-link">Withdraw <i class="fas fa-arrow-right"></i></a>
+          </div>
+          
+          <div class="service-card" onclick="handleServiceClick('deposit')">
+            <div class="service-icon">
+              <img src="./images/deposit.png" alt="Bank Deposit" />
+            </div>
+            <h3>Bank Deposit</h3>
+            <p>Secure deposits with high interest</p>
+            <a href="#" class="service-link">Deposit Now <i class="fas fa-arrow-right"></i></a>
+          </div>
+          
+          <div class="service-card" onclick="handleServiceClick('payment')">
+            <div class="service-icon">
+              <img src="./images/cashless-payment 1.png" alt="Online Payment" />
+            </div>
+            <h3>Online Payment</h3>
+            <p>Pay bills and shop securely online</p>
+            <a href="#" class="service-link">Pay Now <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards & Recognition Section -->
+    <section class="awards-section">
+      <div class="container">
+        <div class="awards-content">
+          <div class="awards-text">
+            <span class="awards-badge">🏆 Award Winning Bank</span>
+            <h2>100+ Awards & Recognition</h2>
+            <p>We're proud to be recognized as one of the leading banks in the region, with over 100 prestigious awards for excellence in banking services, customer satisfaction, and innovation.</p>
+            
+            <div class="awards-list">
+              <div class="award-item">
+                <i class="fas fa-trophy"></i>
+                <div>
+                  <h4>Best Regional Bank 2024</h4>
+                  <p>Banking Excellence Awards</p>
+                </div>
+              </div>
+              <div class="award-item">
+                <i class="fas fa-medal"></i>
+                <div>
+                  <h4>Customer Service Excellence</h4>
+                  <p>National Banking Forum</p>
+                </div>
+              </div>
+              <div class="award-item">
+                <i class="fas fa-star"></i>
+                <div>
+                  <h4>Digital Innovation Leader</h4>
+                  <p>FinTech Awards 2023</p>
+                </div>
+              </div>
+            </div>
+            
+            <button class="btn-learn-more" onclick="window.location.href='About/about.html'">
+              Learn More <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+          
+          <div class="awards-visual">
+            <div class="awards-circle">
+              <div class="award-count">100+</div>
+              <p>Awards Won</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <h2 class="section-title">Why Choose Us?</h2>
+        <p class="section-subtitle">Experience banking like never before</p>
+        
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3>Mobile Banking</h3>
+            <p>Bank on the go with our user-friendly mobile app. Access your accounts anytime, anywhere.</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Secure Transactions</h3>
+            <p>Your security is our priority. All transactions are encrypted with bank-grade security.</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h3>24/7 Support</h3>
+            <p>Our dedicated support team is always ready to assist you round the clock.</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-percent"></i>
+            </div>
+            <h3>Best Interest Rates</h3>
+            <p>Enjoy competitive interest rates on savings accounts and deposits.</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-bolt"></i>
+            </div>
+            <h3>Instant Approval</h3>
+            <p>Get your loans and accounts approved within 24 hours with minimal documentation.</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-gift"></i>
+            </div>
+            <h3>Reward Programs</h3>
+            <p>Earn rewards and cashback on every transaction with our exclusive programs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Loan Products Section -->
+    <section class="loan-products">
+      <div class="container">
+        <h2 class="section-title">Our Loan Products</h2>
+        <p class="section-subtitle">Flexible financing solutions for every need</p>
+        
+        <div class="loan-grid">
+          <div class="loan-card-home">
+            <div class="loan-icon-home">🏠</div>
+            <h3>Home Loan</h3>
+            <p class="loan-rate">Starting at 7.5% p.a.</p>
+            <ul>
+              <li>Up to ₹5 Crores</li>
+              <li>30 Years Tenure</li>
+              <li>Tax Benefits</li>
+            </ul>
+            <button class="btn-loan" onclick="window.location.href='loan/loan.html'">Apply Now</button>
+          </div>
+          
+          <div class="loan-card-home">
+            <div class="loan-icon-home">💼</div>
+            <h3>Business Loan</h3>
+            <p class="loan-rate">Starting at 9.0% p.a.</p>
+            <ul>
+              <li>Up to ₹1 Crore</li>
+              <li>10 Years Tenure</li>
+              <li>Quick Disbursal</li>
+            </ul>
+            <button class="btn-loan" onclick="window.location.href='loan/loan.html'">Apply Now</button>
+          </div>
+          
+          <div class="loan-card-home">
+            <div class="loan-icon-home">👤</div>
+            <h3>Personal Loan</h3>
+            <p class="loan-rate">Starting at 8.5% p.a.</p>
+            <ul>
+              <li>Up to ₹25 Lakhs</li>
+              <li>5 Years Tenure</li>
+              <li>Minimal Docs</li>
+            </ul>
+            <button class="btn-loan" onclick="window.location.href='loan/loan.html'">Apply Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section-home">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Ready to Get Started?</h2>
+          <p>Open your account today and experience the future of banking</p>
+          <button class="btn-cta" onclick="openAccountModal()">Open Account Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3>State Bank of Salem</h3>
+            <p>Your trusted banking partner since 1985. Providing comprehensive financial solutions with excellence and integrity.</p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="About/about.html">About Us</a></li>
+              <li><a href="loan/loan.html">Loans</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#">Savings Account</a></li>
+              <li><a href="#">Current Account</a></li>
+              <li><a href="#">Fixed Deposits</a></li>
+              <li><a href="#">Credit Cards</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="contact-info">
+              <li><i class="fas fa-phone"></i> +91 1800-123-4567</li>
+              <li><i class="fas fa-envelope"></i> info@salembank.com</li>
+              <li><i class="fas fa-map-marker-alt"></i> Salem, Tamil Nadu</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="footer-bottom">
+          <p>&copy; 2025 State Bank of Salem. All rights reserved.</p>
+          <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Disclaimer</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Account Opening Modal -->
+    <div id="accountModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeAccountModal()">&times;</span>
+        <h2>Open a New Account</h2>
+        <p class="modal-subtitle">Start your banking journey with us</p>
+        <form id="accountForm" onsubmit="submitAccountForm(event)">
+          <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" pattern="[0-9]{11}" placeholder="11-digit mobile number" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="accountType">Account Type *</label>
+            <select id="accountType" required>
+              <option value="">Select Account Type</option>
+              <option value="savings">Savings Account</option>
+              <option value="current">Current Account</option>
+              <option value="salary">Salary Account</option>
+            </select>
+          </div>
+          
+          <button type="submit" class="btn-submit">Submit Application</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Balance Check Modal -->
+    <div id="balanceModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeBalanceModal()">&times;</span>
+        <h2>Check Account Balance</h2>
+        <p class="modal-subtitle">Enter your account details</p>
+        <form id="balanceForm" onsubmit="submitBalanceForm(event)">
+          <div class="form-group">
+            <label for="accountNumber">Account Number *</label>
+            <input type="text" id="accountNumber" pattern="[0-9]{10,16}" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="mobileNumber">Registered Mobile Number *</label>
+            <input type="tel" id="mobileNumber" pattern="[0-9]{11}" required>
+          </div>
+          
+          <button type="submit" class="btn-submit">Check Balance</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal success-modal">
+      <div class="modal-content success-content">
+        <div class="success-icon">
+          <div class="checkmark-circle">
+            <div class="checkmark"></div>
+          </div>
+        </div>
+        <h2 id="successTitle">Success!</h2>
+        <p id="successMessage">Your request has been processed successfully.</p>
+        <button class="btn-success-close" onclick="closeSuccessModal()">Close</button>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>

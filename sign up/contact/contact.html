@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | State Bank of Salem</title>
+  <!-- <link rel="stylesheet" href="../css/style.css"> -->
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="contact-header">
+    <div class="container">
+      <h1>Get in Touch</h1>
+      <p class="subtitle">We're here to help you with all your banking needs</p>
+    </div>
+  </header>
+
+  <!-- Quick Contact Section -->
+  <section class="quick-contact">
+    <div class="container">
+      <div class="quick-contact-grid">
+        <div class="quick-contact-card">
+          <div class="contact-icon phone-icon">
+            <i class="fas fa-phone-alt"></i>
+          </div>
+          <h3>Call Us</h3>
+          <p>24/7 Customer Support</p>
+          <a href="tel:18001234567" class="contact-link">1800-123-4567</a>
+          <span class="contact-note">Toll-free number</span>
+        </div>
+
+        <div class="quick-contact-card">
+          <div class="contact-icon email-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <h3>Email Us</h3>
+          <p>We'll respond within 24 hours</p>
+          <a href="mailto:support@salembank.com" class="contact-link">support@salembank.com</a>
+          <span class="contact-note">General inquiries</span>
+        </div>
+
+        <div class="quick-contact-card">
+          <div class="contact-icon chat-icon">
+            <i class="fas fa-comments"></i>
+          </div>
+          <h3>Live Chat</h3>
+          <p>Chat with our experts</p>
+          <button class="contact-link btn-chat" onclick="openLiveChat()">Start Chat</button>
+          <span class="contact-note">Available 9 AM - 6 PM</span>
+        </div>
+
+        <div class="quick-contact-card">
+          <div class="contact-icon whatsapp-icon">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <h3>WhatsApp</h3>
+          <p>Message us on WhatsApp</p>
+          <a href="https://wa.me/918001234567" target="_blank" class="contact-link">+91 800-123-4567</a>
+          <span class="contact-note">Quick responses</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Contact Form Section -->
+  <section class="contact-form-section">
+    <div class="container">
+      <div class="contact-form-wrapper">
+        <div class="form-info">
+          <h2>Send Us a Message</h2>
+          <p>Have a question or feedback? Fill out the form and our team will get back to you as soon as possible.</p>
+          
+          <div class="info-list">
+            <div class="info-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>Business Hours</h4>
+                <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                <p>Saturday: 9:00 AM - 2:00 PM</p>
+                <p>Sunday: Closed</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Head Office</h4>
+                <p>123 Main Street, Salem</p>
+                <p>Tamil Nadu - 636001</p>
+                <p>India</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fas fa-globe"></i>
+              <div>
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                  <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                  <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                  <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                  <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                  <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-container">
+          <form id="contactForm" onsubmit="submitContactForm(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" required>
+                <option value="">Select a subject</option>
+                <option value="account">Account Services</option>
+                <option value="loans">Loan Inquiry</option>
+                <option value="cards">Credit/Debit Cards</option>
+                <option value="complaint">Complaint/Issue</option>
+                <option value="feedback">Feedback</option>
+                <option value="technical">Technical Support</option>
+                <option value="branch">Branch Services</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" rows="6" placeholder="Tell us how we can help you..." required></textarea>
+            </div>
+
+            <div class="form-group checkbox-group">
+              <input type="checkbox" id="consent" required>
+              <label for="consent">I agree to be contacted by State Bank of Salem regarding my inquiry *</label>
+            </div>
+
+            <button type="submit" class="btn-submit-contact">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Branch Locator Section -->
+  <section class="branch-locator">
+    <div class="container">
+      <h2>Find a Branch or ATM</h2>
+      <p class="section-subtitle">Locate our nearest branch or ATM for your convenience</p>
+
+      <div class="locator-controls">
+        <div class="search-box-locator">
+          <input type="text" id="locationSearch" placeholder="Enter city, area, or pincode...">
+          <button class="btn-search-location" onclick="searchLocation()">
+            <i class="fas fa-search"></i> Search
+          </button>
+        </div>
+
+        <div class="filter-buttons">
+          <button class="filter-btn active" onclick="filterLocations('all')">
+            <i class="fas fa-list"></i> All
+          </button>
+          <button class="filter-btn" onclick="filterLocations('branch')">
+            <i class="fas fa-building"></i> Branches
+          </button>
+          <button class="filter-btn" onclick="filterLocations('atm')">
+            <i class="fas fa-credit-card"></i> ATMs
+          </button>
+        </div>
+      </div>
+
+      <div class="branches-grid">
+        <!-- Main Branch -->
+        <div class="branch-card" data-type="branch">
+          <div class="branch-badge main-branch">Main Branch</div>
+          <div class="branch-icon">
+            <i class="fas fa-building"></i>
+          </div>
+          <h3>Salem Main Branch</h3>
+          <div class="branch-details">
+            <p><i class="fas fa-map-marker-alt"></i> 123 Main Street, Salem - 636001</p>
+            <p><i class="fas fa-phone"></i> +91 427-1234567</p>
+            <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM, Sat: 9:00 AM - 2:00 PM</p>
+          </div>
+          <div class="branch-services">
+            <span class="service-tag">Full Service</span>
+            <span class="service-tag">ATM</span>
+            <span class="service-tag">Locker</span>
+          </div>
+          <button class="btn-directions" onclick="getDirections('Salem Main Branch')">
+            <i class="fas fa-directions"></i> Get Directions
+          </button>
+        </div>
+
+        <!-- Branch 2 -->
+        <div class="branch-card" data-type="branch">
+          <div class="branch-icon">
+            <i class="fas fa-building"></i>
+          </div>
+          <h3>Cherry Road Branch</h3>
+          <div class="branch-details">
+            <p><i class="fas fa-map-marker-alt"></i> 45 Cherry Road, Salem - 636002</p>
+            <p><i class="fas fa-phone"></i> +91 427-2345678</p>
+            <p><i class="fas fa-clock"></i> Mon-Fri: 10:00 AM - 5:00 PM, Sat: 10:00 AM - 1:00 PM</p>
+          </div>
+          <div class="branch-services">
+            <span class="service-tag">Full Service</span>
+            <span class="service-tag">ATM</span>
+          </div>
+          <button class="btn-directions" onclick="getDirections('Cherry Road Branch')">
+            <i class="fas fa-directions"></i> Get Directions
+          </button>
+        </div>
+
+        <!-- Branch 3 -->
+        <div class="branch-card" data-type="branch">
+          <div class="branch-icon">
+            <i class="fas fa-building"></i>
+          </div>
+          <h3>Fairlands Branch</h3>
+          <div class="branch-details">
+            <p><i class="fas fa-map-marker-alt"></i> 78 Fairlands, Salem - 636016</p>
+            <p><i class="fas fa-phone"></i> +91 427-3456789</p>
+            <p><i class="fas fa-clock"></i> Mon-Fri: 10:00 AM - 5:00 PM, Sat: Closed</p>
+          </div>
+          <div class="branch-services">
+            <span class="service-tag">Basic Service</span>
+            <span class="service-tag">ATM</span>
+          </div>
+          <button class="btn-directions" onclick="getDirections('Fairlands Branch')">
+            <i class="fas fa-directions"></i> Get Directions
+          </button>
+        </div>
+
+        <!-- ATM 1 -->
+        <div class="branch-card" data-type="atm">
+          <div class="branch-icon atm-icon-card">
+            <i class="fas fa-credit-card"></i>
+          </div>
+          <h3>Junction ATM</h3>
+          <div class="branch-details">
+            <p><i class="fas fa-map-marker-alt"></i> Near Railway Junction, Salem - 636003</p>
+            <p><i class="fas fa-clock"></i> 24/7 Available</p>
+          </div>
+          <div class="branch-services">
+            <span class="service-tag">Cash Withdrawal</span>
+            <span class="service-tag">Deposit</span>
+          </div>
+          <button class="btn-directions" onclick="getDirections('Junction ATM')">
+            <i class="fas fa-directions"></i> Get Directions
+          </button>
+        </div>
+
+        <!-- ATM 2 -->
+        <div class="branch-card" data-type="atm">
+          <div class="branch-icon atm-icon-card">
+            <i class="fas fa-credit-card"></i>
+          </div>
+          <h3>Mall Road ATM</h3>
+          <div class="branch-details">
+            <p><i class="fas fa-map-marker-alt"></i> City Mall, Mall Road, Salem - 636004</p>
+            <p><i class="fas fa-clock"></i> 24/7 Available</p>
+          </div>
+          <div class="branch-services">
+            <span class="service-tag">Cash Withdrawal</span>
+            <span class="service-tag">Balance Inquiry</span>
+          </div>
+          <button class="btn-directions" onclick="getDirections('Mall Road ATM')">
+            <i class="fas fa-directions"></i> Get Directions
+          </button>
+        </div>
+
+        <!-- ATM 3 -->
+        <div class="branch-card" data-type="atm">
+          <div class="branch-icon atm-icon-card">
+            <i class="fas fa-credit-card"></i>
+          </div>
+          <h3>Hospital Road ATM</h3>
+          <div class="branch-details">
+            <p><i class="fas fa-map-marker-alt"></i> Near City Hospital, Salem - 636005</p>
+            <p><i class="fas fa-clock"></i> 24/7 Available</p>
+          </div>
+          <div class="branch-services">
+            <span class="service-tag">Cash Withdrawal</span>
+          </div>
+          <button class="btn-directions" onclick="getDirections('Hospital Road ATM')">
+            <i class="fas fa-directions"></i> Get Directions
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Department Contacts Section -->
+  <section class="department-contacts">
+    <div class="container">
+      <h2>Department Contacts</h2>
+      <p class="section-subtitle">Reach out to specific departments for specialized assistance</p>
+
+      <div class="departments-grid">
+        <div class="department-card">
+          <div class="dept-icon">
+            <i class="fas fa-user-shield"></i>
+          </div>
+          <h3>Customer Care</h3>
+          <div class="dept-info">
+            <p><i class="fas fa-phone"></i> 1800-123-4567</p>
+            <p><i class="fas fa-envelope"></i> customercare@salembank.com</p>
+            <p><i class="fas fa-clock"></i> 24/7 Available</p>
+          </div>
+          <button class="btn-dept" onclick="openDeptModal('Customer Care')">Contact</button>
+        </div>
+
+        <div class="department-card">
+          <div class="dept-icon">
+            <i class="fas fa-hand-holding-usd"></i>
+          </div>
+          <h3>Loan Department</h3>
+          <div class="dept-info">
+            <p><i class="fas fa-phone"></i> 1800-123-4568</p>
+            <p><i class="fas fa-envelope"></i> loans@salembank.com</p>
+            <p><i class="fas fa-clock"></i> Mon-Sat: 9 AM - 6 PM</p>
+          </div>
+          <button class="btn-dept" onclick="openDeptModal('Loan Department')">Contact</button>
+        </div>
+
+        <div class="department-card">
+          <div class="dept-icon">
+            <i class="fas fa-credit-card"></i>
+          </div>
+          <h3>Credit Card Services</h3>
+          <div class="dept-info">
+            <p><i class="fas fa-phone"></i> 1800-123-4569</p>
+            <p><i class="fas fa-envelope"></i> cards@salembank.com</p>
+            <p><i class="fas fa-clock"></i> 24/7 Available</p>
+          </div>
+          <button class="btn-dept" onclick="openDeptModal('Credit Card Services')">Contact</button>
+        </div>
+
+        <div class="department-card">
+          <div class="dept-icon">
+            <i class="fas fa-exclamation-triangle"></i>
+          </div>
+          <h3>Complaint Resolution</h3>
+          <div class="dept-info">
+            <p><i class="fas fa-phone"></i> 1800-123-4570</p>
+            <p><i class="fas fa-envelope"></i> complaints@salembank.com</p>
+            <p><i class="fas fa-clock"></i> Mon-Fri: 9 AM - 6 PM</p>
+          </div>
+          <button class="btn-dept" onclick="openDeptModal('Complaint Resolution')">Contact</button>
+        </div>
+
+        <div class="department-card">
+          <div class="dept-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>Investment Advisory</h3>
+          <div class="dept-info">
+            <p><i class="fas fa-phone"></i> 1800-123-4571</p>
+            <p><i class="fas fa-envelope"></i> investment@salembank.com</p>
+            <p><i class="fas fa-clock"></i> Mon-Fri: 10 AM - 5 PM</p>
+          </div>
+          <button class="btn-dept" onclick="openDeptModal('Investment Advisory')">Contact</button>
+        </div>
+
+        <div class="department-card">
+          <div class="dept-icon">
+            <i class="fas fa-briefcase"></i>
+          </div>
+          <h3>Corporate Banking</h3>
+          <div class="dept-info">
+            <p><i class="fas fa-phone"></i> 1800-123-4572</p>
+            <p><i class="fas fa-envelope"></i> corporate@salembank.com</p>
+            <p><i class="fas fa-clock"></i> Mon-Fri: 9 AM - 6 PM</p>
+          </div>
+          <button class="btn-dept" onclick="openDeptModal('Corporate Banking')">Contact</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+      <p class="section-subtitle">Find quick answers to common questions</p>
+
+      <div class="faq-container">
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <h3>How do I open a savings account?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>You can open a savings account by visiting any of our branches with your ID proof, address proof, and passport-size photographs. Alternatively, you can apply online through our website or mobile app and complete the process with video KYC.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <h3>What are your customer service hours?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Our phone banking and customer support are available 24/7. Branch banking hours are Monday to Friday: 9:00 AM - 6:00 PM, and Saturday: 9:00 AM - 2:00 PM. We are closed on Sundays and public holidays.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <h3>How can I apply for a loan?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>You can apply for a loan through our website, mobile app, by visiting any branch, or by calling our loan department at 1800-123-4568. Our loan officers will guide you through the application process and required documentation.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <h3>How do I activate internet banking?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>You can activate internet banking by visiting your nearest branch or through our mobile app. You'll need your account number and registered mobile number. Once activated, you'll receive your user ID and temporary password via SMS.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <h3>What should I do if my card is lost or stolen?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Immediately call our 24/7 customer care at 1800-123-4567 to block your card. You can also block it through internet banking or mobile app. After blocking, visit your nearest branch to apply for a replacement card.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <h3>How do I update my contact details?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>You can update your contact details by visiting any branch with a valid ID proof, through internet banking, or by downloading and submitting the account modification form available on our website.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-cta">
+        <p>Still have questions?</p>
+        <button class="btn-faq-contact" onclick="scrollToForm()">Contact Us</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feedback Section -->
+  <section class="feedback-section">
+    <div class="container">
+      <div class="feedback-content">
+        <div class="feedback-text">
+          <h2>We Value Your Feedback</h2>
+          <p>Your opinion helps us improve our services. Share your experience with State Bank of Salem.</p>
+        </div>
+        <button class="btn-feedback" onclick="openFeedbackModal()">
+          <i class="fas fa-star"></i> Give Feedback
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Modal -->
+  <div id="successModal" class="modal success-modal">
+    <div class="modal-content success-content">
+      <div class="success-icon">
+        <div class="checkmark-circle">
+          <div class="checkmark"></div>
+        </div>
+      </div>
+      <h2 id="successTitle">Message Sent Successfully!</h2>
+      <p id="successMessage">Thank you for contacting us. We'll get back to you within 24 hours.</p>
+      <button class="btn-success-close" onclick="closeSuccessModal()">Close</button>
+    </div>
+  </div>
+
+  <!-- Department Modal -->
+  <div id="deptModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeDeptModal()">&times;</span>
+      <h2 id="deptTitle">Contact Department</h2>
+      <p class="modal-subtitle">Send a message to our team</p>
+      <form id="deptForm" onsubmit="submitDeptForm(event)">
+        <div class="form-group">
+          <label for="deptName">Full Name *</label>
+          <input type="text" id="deptName" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="deptEmail">Email *</label>
+          <input type="email" id="deptEmail" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="deptPhone">Phone Number *</label>
+          <input type="tel" id="deptPhone" pattern="[0-9]{10}" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="deptSubject">Subject *</label>
+          <input type="text" id="deptSubject" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="deptMessage">Message *</label>
+          <textarea id="deptMessage" rows="4" required></textarea>
+        </div>
+        
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Feedback Modal -->
+  <div id="feedbackModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeFeedbackModal()">&times;</span>
+      <h2>Share Your Feedback</h2>
+      <p class="modal-subtitle">Help us serve you better</p>
+      <form id="feedbackForm" onsubmit="submitFeedbackForm(event)">
+        <div class="form-group">
+          <label for="feedbackName">Full Name *</label>
+          <input type="text" id="feedbackName" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="feedbackEmail">Email *</label>
+          <input type="email" id="feedbackEmail" required>
+        </div>
+        
+        <div class="form-group">
+          <label>Rate Your Experience *</label>
+          <div class="rating-stars">
+            <i class="far fa-star" data-rating="1"></i>
+            <i class="far fa-star" data-rating="2"></i>
+            <i class="far fa-star" data-rating="3"></i>
+            <i class="far fa-star" data-rating="4"></i>
+            <i class="far fa-star" data-rating="5"></i>
+          </div>
+          <input type="hidden" id="rating" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="feedbackCategory">Feedback Category *</label>
+          <select id="feedbackCategory" required>
+            <option value="">Select category</option>
+            <option value="service">Customer Service</option>
+            <option value="branch">Branch Experience</option>
+            <option value="digital">Digital Banking</option>
+            <option value="products">Products & Services</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label for="feedbackMessage">Your Feedback *</label>
+          <textarea id="feedbackMessage" rows="5" required></textarea>
+        </div>
+        
+        <button type="submit" class="btn-submit">Submit Feedback</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Back to Home -->
+  <div class="back-home">
+    <a href="../index.html" class="btn-back">⬅ Back to Home</a>
+  </div>
+
+  <script src="contact.js"></script>
+</body>
+</html>

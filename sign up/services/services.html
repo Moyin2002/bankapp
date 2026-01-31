@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banking Services | State Bank of Salem</title>
+  <!-- <link rel="stylesheet" href="../css/style.css"> -->
+  <link rel="stylesheet" href="services.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="services-header">
+    <div class="container">
+      <h1>Our Banking Services</h1>
+      <p class="subtitle">Comprehensive financial solutions tailored for every need</p>
+    </div>
+  </header>
+
+  <!-- Service Categories Navigation -->
+  <section class="service-nav">
+    <div class="container">
+      <div class="service-tabs">
+        <button class="tab-btn active" onclick="showCategory('personal')">
+          <i class="fas fa-user"></i> Personal Banking
+        </button>
+        <button class="tab-btn" onclick="showCategory('business')">
+          <i class="fas fa-briefcase"></i> Business Banking
+        </button>
+        <button class="tab-btn" onclick="showCategory('digital')">
+          <i class="fas fa-mobile-alt"></i> Digital Services
+        </button>
+        <button class="tab-btn" onclick="showCategory('investment')">
+          <i class="fas fa-chart-line"></i> Investments
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Personal Banking Services -->
+  <section id="personal" class="service-category active">
+    <div class="container">
+      <h2>Personal Banking Services</h2>
+      <p class="section-subtitle">Banking solutions designed for individuals and families</p>
+
+      <!-- Account Services -->
+      <div class="service-section">
+        <h3 class="service-section-title">
+          <i class="fas fa-piggy-bank"></i> Account Services
+        </h3>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon savings-icon">
+                <i class="fas fa-wallet"></i>
+              </div>
+              <h4>Savings Account</h4>
+            </div>
+            <p class="service-desc">Start saving with attractive interest rates and flexible banking options.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> 4% interest per annum</li>
+              <li><i class="fas fa-check-circle"></i> Zero balance account option</li>
+              <li><i class="fas fa-check-circle"></i> Free debit card & checkbook</li>
+              <li><i class="fas fa-check-circle"></i> Mobile & internet banking</li>
+              <li><i class="fas fa-check-circle"></i> Auto-sweep facility</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Savings Account')">Open Account</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon salary-icon">
+                <i class="fas fa-user-tie"></i>
+              </div>
+              <h4>Salary Account</h4>
+            </div>
+            <p class="service-desc">Exclusive benefits for salaried professionals with zero balance requirement.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Zero minimum balance</li>
+              <li><i class="fas fa-check-circle"></i> Free unlimited ATM withdrawals</li>
+              <li><i class="fas fa-check-circle"></i> Pre-approved personal loans</li>
+              <li><i class="fas fa-check-circle"></i> Complimentary insurance</li>
+              <li><i class="fas fa-check-circle"></i> Preferential interest rates</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Salary Account')">Apply Now</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon senior-icon">
+              <div class="service-icon-inner">
+                <i class="fas fa-user-clock"></i>
+              </div>
+              <h4>Senior Citizen Account</h4>
+            </div>
+            <p class="service-desc">Special benefits and higher interest rates for our senior customers.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> 4.5% interest rate</li>
+              <li><i class="fas fa-check-circle"></i> Free medical insurance</li>
+              <li><i class="fas fa-check-circle"></i> Priority customer service</li>
+              <li><i class="fas fa-check-circle"></i> Free locker facility</li>
+              <li><i class="fas fa-check-circle"></i> Dedicated relationship manager</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Senior Citizen Account')">Get Started</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Deposit Services -->
+      <div class="service-section">
+        <h3 class="service-section-title">
+          <i class="fas fa-coins"></i> Deposit Services
+        </h3>
+        <div class="services-grid">
+          <div class="service-card highlighted">
+            <div class="popular-badge">Most Popular</div>
+            <div class="service-header">
+              <div class="service-icon fixed-icon">
+                <i class="fas fa-landmark"></i>
+              </div>
+              <h4>Fixed Deposit</h4>
+            </div>
+            <p class="service-desc">Secure investment with guaranteed returns and flexible tenure options.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Up to 7.5% p.a. interest</li>
+              <li><i class="fas fa-check-circle"></i> 7 days to 10 years tenure</li>
+              <li><i class="fas fa-check-circle"></i> Loan against FD available</li>
+              <li><i class="fas fa-check-circle"></i> Auto-renewal facility</li>
+              <li><i class="fas fa-check-circle"></i> Tax-saving options</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Fixed Deposit')">Book FD</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon recurring-icon">
+                <i class="fas fa-calendar-check"></i>
+              </div>
+              <h4>Recurring Deposit</h4>
+            </div>
+            <p class="service-desc">Build your savings with monthly deposits and earn attractive returns.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> 6.5% interest per annum</li>
+              <li><i class="fas fa-check-circle"></i> Flexible installment amounts</li>
+              <li><i class="fas fa-check-circle"></i> 6 months to 10 years tenure</li>
+              <li><i class="fas fa-check-circle"></i> Auto-debit facility</li>
+              <li><i class="fas fa-check-circle"></i> Loan facility available</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Recurring Deposit')">Start RD</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon minor-icon">
+                <i class="fas fa-child"></i>
+              </div>
+              <h4>Minor Account</h4>
+            </div>
+            <p class="service-desc">Start your child's savings journey early with special benefits.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Zero minimum balance</li>
+              <li><i class="fas fa-check-circle"></i> Higher interest rates</li>
+              <li><i class="fas fa-check-circle"></i> Free ATM card with parental control</li>
+              <li><i class="fas fa-check-circle"></i> Financial literacy programs</li>
+              <li><i class="fas fa-check-circle"></i> Insurance coverage included</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Minor Account')">Open Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Loan Services -->
+      <div class="service-section">
+        <h3 class="service-section-title">
+          <i class="fas fa-hand-holding-usd"></i> Personal Loan Services
+        </h3>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon home-icon">
+                <i class="fas fa-home"></i>
+              </div>
+              <h4>Home Loan</h4>
+            </div>
+            <p class="service-desc">Turn your dream of owning a home into reality with our affordable home loans.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Starting at 7.5% p.a.</li>
+              <li><i class="fas fa-check-circle"></i> Up to ₹5 crores loan amount</li>
+              <li><i class="fas fa-check-circle"></i> 30 years repayment tenure</li>
+              <li><i class="fas fa-check-circle"></i> Tax benefits under Section 80C</li>
+              <li><i class="fas fa-check-circle"></i> Balance transfer facility</li>
+            </ul>
+            <button class="btn-service-apply" onclick="window.location.href='../loan/loan.html'">Apply for Loan</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon personal-icon">
+                <i class="fas fa-user"></i>
+              </div>
+              <h4>Personal Loan</h4>
+            </div>
+            <p class="service-desc">Quick personal loans with minimal documentation and fast approval.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Starting at 8.5% p.a.</li>
+              <li><i class="fas fa-check-circle"></i> Up to ₹25 lakhs</li>
+              <li><i class="fas fa-check-circle"></i> Quick approval in 24 hours</li>
+              <li><i class="fas fa-check-circle"></i> Minimal documentation</li>
+              <li><i class="fas fa-check-circle"></i> Flexible repayment options</li>
+            </ul>
+            <button class="btn-service-apply" onclick="window.location.href='../loan/loan.html'">Get Loan</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon vehicle-icon">
+                <i class="fas fa-car"></i>
+              </div>
+              <h4>Vehicle Loan</h4>
+            </div>
+            <p class="service-desc">Finance your dream car or bike with attractive interest rates.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Starting at 8.0% p.a.</li>
+              <li><i class="fas fa-check-circle"></i> Up to ₹50 lakhs</li>
+              <li><i class="fas fa-check-circle"></i> 90% on-road price financing</li>
+              <li><i class="fas fa-check-circle"></i> New & used vehicles covered</li>
+              <li><i class="fas fa-check-circle"></i> Fast processing</li>
+            </ul>
+            <button class="btn-service-apply" onclick="window.location.href='../loan/loan.html'">Apply Now</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon education-icon">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <h4>Education Loan</h4>
+            </div>
+            <p class="service-desc">Invest in your future with comprehensive education financing.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Starting at 7.0% p.a.</li>
+              <li><i class="fas fa-check-circle"></i> Up to ₹1.5 crores</li>
+              <li><i class="fas fa-check-circle"></i> Moratorium period available</li>
+              <li><i class="fas fa-check-circle"></i> Domestic & international studies</li>
+              <li><i class="fas fa-check-circle"></i> Covers tuition & living expenses</li>
+            </ul>
+            <button class="btn-service-apply" onclick="window.location.href='../loan/loan.html'">Apply for Loan</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon gold-icon">
+                <i class="fas fa-gem"></i>
+              </div>
+              <h4>Gold Loan</h4>
+            </div>
+            <p class="service-desc">Instant loans against your gold ornaments with competitive rates.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Starting at 6.5% p.a.</li>
+              <li><i class="fas fa-check-circle"></i> Up to 75% of gold value</li>
+              <li><i class="fas fa-check-circle"></i> Instant approval & disbursal</li>
+              <li><i class="fas fa-check-circle"></i> Secure gold storage</li>
+              <li><i class="fas fa-check-circle"></i> Flexible repayment</li>
+            </ul>
+            <button class="btn-service-apply" onclick="window.location.href='../loan/loan.html'">Get Gold Loan</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card Services -->
+      <div class="service-section">
+        <h3 class="service-section-title">
+          <i class="fas fa-credit-card"></i> Card Services
+        </h3>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon debit-icon">
+                <i class="fas fa-credit-card"></i>
+              </div>
+              <h4>Debit Card</h4>
+            </div>
+            <p class="service-desc">Shop, withdraw and pay with ease using our secure debit cards.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Classic, Gold & Platinum variants</li>
+              <li><i class="fas fa-check-circle"></i> Contactless payment enabled</li>
+              <li><i class="fas fa-check-circle"></i> Zero annual fee (Classic)</li>
+              <li><i class="fas fa-check-circle"></i> Cashback & rewards</li>
+              <li><i class="fas fa-check-circle"></i> Worldwide acceptance</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Debit Card')">Get Card</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon credit-icon">
+                <i class="fas fa-credit-card"></i>
+              </div>
+              <h4>Credit Card</h4>
+            </div>
+            <p class="service-desc">Enjoy credit facility with rewards, cashback and exclusive benefits.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Up to 50 days interest-free</li>
+              <li><i class="fas fa-check-circle"></i> Reward points on purchases</li>
+              <li><i class="fas fa-check-circle"></i> Airport lounge access</li>
+              <li><i class="fas fa-check-circle"></i> Fuel surcharge waiver</li>
+              <li><i class="fas fa-check-circle"></i> EMI conversion facility</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Credit Card')">Apply Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Business Banking Services -->
+  <section id="business" class="service-category">
+    <div class="container">
+      <h2>Business Banking Services</h2>
+      <p class="section-subtitle">Comprehensive solutions for businesses of all sizes</p>
+
+      <div class="service-section">
+        <h3 class="service-section-title">
+          <i class="fas fa-building"></i> Business Accounts
+        </h3>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon current-icon">
+                <i class="fas fa-briefcase"></i>
+              </div>
+              <h4>Current Account</h4>
+            </div>
+            <p class="service-desc">Perfect for businesses with high transaction volumes.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Unlimited transactions</li>
+              <li><i class="fas fa-check-circle"></i> Overdraft facility available</li>
+              <li><i class="fas fa-check-circle"></i> Free checkbook (50 leaves)</li>
+              <li><i class="fas fa-check-circle"></i> Cash management services</li>
+              <li><i class="fas fa-check-circle"></i> Trade finance support</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Current Account')">Open Account</button>
+          </div>
+
+          <div class="service-card highlighted">
+            <div class="popular-badge">Recommended</div>
+            <div class="service-header">
+              <div class="service-icon business-icon">
+                <i class="fas fa-chart-line"></i>
+              </div>
+              <h4>Business Loan</h4>
+            </div>
+            <p class="service-desc">Fuel your business growth with our flexible business loans.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Starting at 9.0% p.a.</li>
+              <li><i class="fas fa-check-circle"></i> Up to ₹1 crore</li>
+              <li><i class="fas fa-check-circle"></i> Working capital support</li>
+              <li><i class="fas fa-check-circle"></i> Flexible repayment tenure</li>
+              <li><i class="fas fa-check-circle"></i> Quick approval process</li>
+            </ul>
+            <button class="btn-service-apply" onclick="window.location.href='../loan/loan.html'">Apply for Loan</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon msme-icon">
+                <i class="fas fa-industry"></i>
+              </div>
+              <h4>MSME Loans</h4>
+            </div>
+            <p class="service-desc">Specialized financing for small and medium enterprises.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Competitive interest rates</li>
+              <li><i class="fas fa-check-circle"></i> Government scheme benefits</li>
+              <li><i class="fas fa-check-circle"></i> Collateral-free options</li>
+              <li><i class="fas fa-check-circle"></i> Business advisory support</li>
+              <li><i class="fas fa-check-circle"></i> Easy documentation</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('MSME Loan')">Learn More</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-section">
+        <h3 class="service-section-title">
+          <i class="fas fa-handshake"></i> Trade & Commerce Services
+        </h3>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon trade-icon">
+                <i class="fas fa-globe"></i>
+              </div>
+              <h4>Trade Finance</h4>
+            </div>
+            <p class="service-desc">Comprehensive solutions for import/export businesses.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Letter of Credit (LC)</li>
+              <li><i class="fas fa-check-circle"></i> Bank Guarantee</li>
+              <li><i class="fas fa-check-circle"></i> Export/Import financing</li>
+              <li><i class="fas fa-check-circle"></i> Documentary collections</li>
+              <li><i class="fas fa-check-circle"></i> Forex services</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Trade Finance')">Get Started</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon merchant-icon">
+                <i class="fas fa-store"></i>
+              </div>
+              <h4>Merchant Services</h4>
+            </div>
+            <p class="service-desc">Accept payments seamlessly with our merchant solutions.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> POS terminals</li>
+              <li><i class="fas fa-check-circle"></i> UPI QR code</li>
+              <li><i class="fas fa-check-circle"></i> Payment gateway integration</li>
+              <li><i class="fas fa-check-circle"></i> Instant settlements</li>
+              <li><i class="fas fa-check-circle"></i> Low transaction charges</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Merchant Services')">Apply Now</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon cash-icon">
+                <i class="fas fa-money-bill-wave"></i>
+              </div>
+              <h4>Cash Management</h4>
+            </div>
+            <p class="service-desc">Efficient cash handling and liquidity management solutions.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Cash pickup & delivery</li>
+              <li><i class="fas fa-check-circle"></i> Bulk deposits</li>
+              <li><i class="fas fa-check-circle"></i> Cash forecasting</li>
+              <li><i class="fas fa-check-circle"></i> Vault services</li>
+              <li><i class="fas fa-check-circle"></i> Real-time reporting</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Cash Management')">Learn More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Digital Services -->
+  <section id="digital" class="service-category">
+    <div class="container">
+      <h2>Digital Banking Services</h2>
+      <p class="section-subtitle">Experience modern banking with our digital solutions</p>
+
+      <div class="service-section">
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon mobile-icon">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+              <h4>Mobile Banking</h4>
+            </div>
+            <p class="service-desc">Complete banking on your smartphone with our feature-rich app.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Fund transfers (IMPS/NEFT/RTGS)</li>
+              <li><i class="fas fa-check-circle"></i> Bill payments & recharge</li>
+              <li><i class="fas fa-check-circle"></i> Account statements</li>
+              <li><i class="fas fa-check-circle"></i> Card management</li>
+              <li><i class="fas fa-check-circle"></i> Apply for loans online</li>
+            </ul>
+            <div class="app-download">
+              <a href="#" class="app-store-btn">
+                <i class="fab fa-apple"></i> App Store
+              </a>
+              <a href="#" class="app-store-btn">
+                <i class="fab fa-google-play"></i> Google Play
+              </a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon internet-icon">
+                <i class="fas fa-laptop"></i>
+              </div>
+              <h4>Internet Banking</h4>
+            </div>
+            <p class="service-desc">Secure online banking from anywhere, anytime.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> 24/7 account access</li>
+              <li><i class="fas fa-check-circle"></i> Download statements</li>
+              <li><i class="fas fa-check-circle"></i> Open FDs online</li>
+              <li><i class="fas fa-check-circle"></i> Manage beneficiaries</li>
+              <li><i class="fas fa-check-circle"></i> Set transaction limits</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Internet Banking')">Register Now</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon upi-icon">
+                <i class="fas fa-qrcode"></i>
+              </div>
+              <h4>UPI Services</h4>
+            </div>
+            <p class="service-desc">Instant payments using Unified Payment Interface.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Instant money transfer</li>
+              <li><i class="fas fa-check-circle"></i> Scan & pay at merchants</li>
+              <li><i class="fas fa-check-circle"></i> No transaction fees</li>
+              <li><i class="fas fa-check-circle"></i> Request money feature</li>
+              <li><i class="fas fa-check-circle"></i> 24/7 availability</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('UPI Services')">Activate UPI</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon whatsapp-icon">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <h4>WhatsApp Banking</h4>
+            </div>
+            <p class="service-desc">Bank through WhatsApp with our AI chatbot.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Balance inquiry</li>
+              <li><i class="fas fa-check-circle"></i> Mini statement</li>
+              <li><i class="fas fa-check-circle"></i> Branch locator</li>
+              <li><i class="fas fa-check-circle"></i> Customer support</li>
+              <li><i class="fas fa-check-circle"></i> Secure messaging</li>
+            </ul>
+            <button class="btn-service-apply" onclick="window.open('https://wa.me/918001234567', '_blank')">Start Chat</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon sms-icon">
+                <i class="fas fa-sms"></i>
+              </div>
+              <h4>SMS Banking</h4>
+            </div>
+            <p class="service-desc">Get instant alerts and perform basic banking via SMS.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Balance inquiry</li>
+              <li><i class="fas fa-check-circle"></i> Transaction alerts</li>
+              <li><i class="fas fa-check-circle"></i> Mini statement</li>
+              <li><i class="fas fa-check-circle"></i> Block ATM card</li>
+              <li><i class="fas fa-check-circle"></i> Cheque status</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('SMS Banking')">Activate Now</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon eStatement-icon">
+                <i class="fas fa-file-pdf"></i>
+              </div>
+              <h4>E-Statements</h4>
+            </div>
+            <p class="service-desc">Receive account statements directly to your email.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Monthly statements</li>
+              <li><i class="fas fa-check-circle"></i> Paperless banking</li>
+              <li><i class="fas fa-check-circle"></i> Secure PDF format</li>
+              <li><i class="fas fa-check-circle"></i> Easy to download</li>
+              <li><i class="fas fa-check-circle"></i> Environment friendly</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('E-Statements')">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Investment Services -->
+  <section id="investment" class="service-category">
+    <div class="container">
+      <h2>Investment & Wealth Management</h2>
+      <p class="section-subtitle">Grow your wealth with expert guidance</p>
+
+      <div class="service-section">
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon mutual-icon">
+                <i class="fas fa-chart-pie"></i>
+              </div>
+              <h4>Mutual Funds</h4>
+            </div>
+            <p class="service-desc">Invest in diverse mutual fund schemes with expert advice.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Wide range of schemes</li>
+              <li><i class="fas fa-check-circle"></i> SIP facility available</li>
+              <li><i class="fas fa-check-circle"></i> Expert fund recommendations</li>
+              <li><i class="fas fa-check-circle"></i> Regular portfolio review</li>
+              <li><i class="fas fa-check-circle"></i> Easy online investment</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Mutual Funds')">Explore Funds</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon insurance-icon">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <h4>Insurance Services</h4>
+            </div>
+            <p class="service-desc">Comprehensive insurance solutions for complete protection.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Life insurance</li>
+              <li><i class="fas fa-check-circle"></i> Health insurance</li>
+              <li><i class="fas fa-check-circle"></i> General insurance</li>
+              <li><i class="fas fa-check-circle"></i> Term plans</li>
+              <li><i class="fas fa-check-circle"></i> Pension plans</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Insurance')">Get Quote</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon demat-icon">
+                <i class="fas fa-chart-bar"></i>
+              </div>
+              <h4>Demat Account</h4>
+            </div>
+            <p class="service-desc">Trade in stocks and securities with ease.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Zero account opening fee</li>
+              <li><i class="fas fa-check-circle"></i> Low brokerage charges</li>
+              <li><i class="fas fa-check-circle"></i> 3-in-1 account facility</li>
+              <li><i class="fas fa-check-circle"></i> Research & advisory</li>
+              <li><i class="fas fa-check-circle"></i> Mobile trading app</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Demat Account')">Open Account</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon bonds-icon">
+                <i class="fas fa-certificate"></i>
+              </div>
+              <h4>Bonds & Debentures</h4>
+            </div>
+            <p class="service-desc">Fixed-income securities with guaranteed returns.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Government bonds</li>
+              <li><i class="fas fa-check-circle"></i> Corporate bonds</li>
+              <li><i class="fas fa-check-circle"></i> Tax-free bonds</li>
+              <li><i class="fas fa-check-circle"></i> Regular interest income</li>
+              <li><i class="fas fa-check-circle"></i> Low risk investment</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Bonds')">Invest Now</button>
+          </div>
+
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon govt-icon">
+                <i class="fas fa-landmark"></i>
+              </div>
+              <h4>Government Schemes</h4>
+            </div>
+            <p class="service-desc">Benefit from government-backed savings schemes.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> PPF (Public Provident Fund)</li>
+              <li><i class="fas fa-check-circle"></i> NSC (National Savings Certificate)</li>
+              <li><i class="fas fa-check-circle"></i> Sukanya Samriddhi Yojana</li>
+              <li><i class="fas fa-check-circle"></i> Senior Citizen Savings Scheme</li>
+              <li><i class="fas fa-check-circle"></i> Tax benefits available</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Government Schemes')">Learn More</button>
+          </div>
+
+          <div class="service-card highlighted">
+            <div class="popular-badge">Wealth Advisory</div>
+            <div class="service-header">
+              <div class="service-icon wealth-icon">
+                <i class="fas fa-hands-helping"></i>
+              </div>
+              <h4>Wealth Management</h4>
+            </div>
+            <p class="service-desc">Personalized wealth management for high net-worth individuals.</p>
+            <ul class="service-benefits">
+              <li><i class="fas fa-check-circle"></i> Dedicated relationship manager</li>
+              <li><i class="fas fa-check-circle"></i> Customized portfolio</li>
+              <li><i class="fas fa-check-circle"></i> Estate planning</li>
+              <li><i class="fas fa-check-circle"></i> Tax advisory</li>
+              <li><i class="fas fa-check-circle"></i> Priority banking services</li>
+            </ul>
+            <button class="btn-service-apply" onclick="applyForService('Wealth Management')">Contact Advisor</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Added Services -->
+  <section class="value-added-services">
+    <div class="container">
+      <h2>Value Added Services</h2>
+      <p class="section-subtitle">Additional services for your convenience</p>
+
+      <div class="vas-grid">
+        <div class="vas-card">
+          <i class="fas fa-key"></i>
+          <h4>Locker Facility</h4>
+          <p>Secure storage for valuables</p>
+          <button class="btn-vas" onclick="applyForService('Locker')">Book Locker</button>
+        </div>
+
+        <div class="vas-card">
+          <i class="fas fa-file-alt"></i>
+          <h4>Demand Draft</h4>
+          <p>Safe payment instrument</p>
+          <button class="btn-vas" onclick="applyForService('Demand Draft')">Request DD</button>
+        </div>
+
+        <div class="vas-card">
+          <i class="fas fa-money-bill-wave"></i>
+          <h4>Foreign Exchange</h4>
+          <p>Forex services for travel</p>
+          <button class="btn-vas" onclick="applyForService('Forex')">Exchange Now</button>
+        </div>
+
+        <div class="vas-card">
+          <i class="fas fa-receipt"></i>
+          <h4>Standing Instructions</h4>
+          <p>Automate recurring payments</p>
+          <button class="btn-vas" onclick="applyForService('Standing Instructions')">Set Up</button>
+        </div>
+
+        <div class="vas-card">
+          <i class="fas fa-university"></i>
+          <h4>Remittance Services</h4>
+          <p>Send money abroad easily</p>
+          <button class="btn-vas" onclick="applyForService('Remittance')">Transfer</button>
+        </div>
+
+        <div class="vas-card">
+          <i class="fas fa-bell"></i>
+          <h4>Alerts & Notifications</h4>
+          <p>Real-time transaction alerts</p>
+          <button class="btn-vas" onclick="applyForService('Alerts')">Activate</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="services-cta">
+    <div class="container">
+      <h2>Need Help Choosing the Right Service?</h2>
+      <p>Our banking experts are here to guide you</p>
+      <div class="cta-buttons">
+        <button class="btn-cta-primary" onclick="window.location.href='../About/about.html#contact'">
+          <i class="fas fa-phone"></i> Contact Us
+        </button>
+        <button class="btn-cta-secondary" onclick="openScheduleModal()">
+          <i class="fas fa-calendar-alt"></i> Schedule Appointment
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Application Modal -->
+  <div id="serviceModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeServiceModal()">&times;</span>
+      <h2 id="serviceTitle">Service Application</h2>
+      <p class="modal-subtitle">Fill in your details to get started</p>
+      <form id="serviceForm" onsubmit="submitServiceForm(event)">
+        <div class="form-group">
+          <label for="serviceName">Full Name *</label>
+          <input type="text" id="serviceName" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="serviceEmail">Email Address *</label>
+          <input type="email" id="serviceEmail" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="servicePhone">Phone Number *</label>
+          <input type="tel" id="servicePhone" pattern="[0-9]{10}" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="serviceType">Service *</label>
+          <input type="text" id="serviceType" readonly>
+        </div>
+        
+        <div class="form-group">
+          <label for="serviceMessage">Additional Information</label>
+          <textarea id="serviceMessage" rows="4"></textarea>
+        </div>
+        
+        <button type="submit" class="btn-submit">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Success Modal -->
+  <div id="successModal" class="modal success-modal">
+    <div class="modal-content success-content">
+      <div class="success-icon">
+        <div class="checkmark-circle">
+          <div class="checkmark"></div>
+        </div>
+      </div>
+      <h2 id="successTitle">Application Submitted!</h2>
+      <p id="successMessage">Thank you for your interest. Our team will contact you shortly.</p>
+      <button class="btn-success-close" onclick="closeSuccessModal()">Close</button>
+    </div>
+  </div>
+
+  <!-- Back to Home -->
+  <div class="back-home">
+    <a href="../index.html" class="btn-back">⬅ Back to Home</a>
+  </div>
+
+  <script src="services.js"></script>
+</body>
+</html>

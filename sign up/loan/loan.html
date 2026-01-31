@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loan Services | State Bank of Salem</title>
+  <link rel="stylesheet" href="loan.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="loan-header">
+    <div class="container">
+      <h1>Loan Services</h1>
+      <p class="subtitle">Flexible financing solutions tailored to your needs</p>
+    </div>
+  </header>
+
+  <!-- Loan Types Section -->
+  <section class="loan-types">
+    <div class="container">
+      <h2>Our Loan Products</h2>
+      <div class="loan-grid">
+        
+        <!-- Personal Loan -->
+        <div class="loan-card">
+          <div class="loan-icon">👤</div>
+          <h3>Personal Loan</h3>
+          <p class="loan-rate">Interest from <strong>8.5%</strong> p.a.</p>
+          <ul class="loan-features">
+            <li>✓ Up to ₹25 lakhs</li>
+            <li>✓ Tenure up to 5 years</li>
+            <li>✓ Quick approval in 24 hours</li>
+            <li>✓ Minimal documentation</li>
+          </ul>
+          <button class="btn-apply" onclick="openApplyModal('Personal Loan')">Apply Now</button>
+        </div>
+
+        <!-- Business Loan -->
+        <div class="loan-card featured">
+          <div class="featured-badge">Popular</div>
+          <div class="loan-icon">💼</div>
+          <h3>Business Loan</h3>
+          <p class="loan-rate">Interest from <strong>9.0%</strong> p.a.</p>
+          <ul class="loan-features">
+            <li>✓ Up to ₹1 crore</li>
+            <li>✓ Tenure up to 10 years</li>
+            <li>✓ Flexible repayment options</li>
+            <li>✓ Working capital support</li>
+          </ul>
+          <button class="btn-apply" onclick="openApplyModal('Business Loan')">Apply Now</button>
+        </div>
+
+        <!-- Home Loan -->
+        <div class="loan-card">
+          <div class="loan-icon">🏠</div>
+          <h3>Home Loan</h3>
+          <p class="loan-rate">Interest from <strong>7.5%</strong> p.a.</p>
+          <ul class="loan-features">
+            <li>✓ Up to ₹5 crores</li>
+            <li>✓ Tenure up to 30 years</li>
+            <li>✓ Tax benefits available</li>
+            <li>✓ Balance transfer facility</li>
+          </ul>
+          <button class="btn-apply" onclick="openApplyModal('Home Loan')">Apply Now</button>
+        </div>
+
+        <!-- Vehicle Loan -->
+        <div class="loan-card">
+          <div class="loan-icon">🚗</div>
+          <h3>Vehicle Loan</h3>
+          <p class="loan-rate">Interest from <strong>8.0%</strong> p.a.</p>
+          <ul class="loan-features">
+            <li>✓ Up to ₹50 lakhs</li>
+            <li>✓ Tenure up to 7 years</li>
+            <li>✓ 90% on-road price financing</li>
+            <li>✓ New & used vehicles</li>
+          </ul>
+          <button class="btn-apply" onclick="openApplyModal('Vehicle Loan')">Apply Now</button>
+        </div>
+
+        <!-- Education Loan -->
+        <div class="loan-card">
+          <div class="loan-icon">🎓</div>
+          <h3>Education Loan</h3>
+          <p class="loan-rate">Interest from <strong>7.0%</strong> p.a.</p>
+          <ul class="loan-features">
+            <li>✓ Up to ₹1.5 crores</li>
+            <li>✓ Moratorium period available</li>
+            <li>✓ Covers tuition & living expenses</li>
+            <li>✓ Domestic & international studies</li>
+          </ul>
+          <button class="btn-apply" onclick="openApplyModal('Education Loan')">Apply Now</button>
+        </div>
+
+        <!-- Gold Loan -->
+        <div class="loan-card">
+          <div class="loan-icon">💰</div>
+          <h3>Gold Loan</h3>
+          <p class="loan-rate">Interest from <strong>6.5%</strong> p.a.</p>
+          <ul class="loan-features">
+            <li>✓ Up to 75% of gold value</li>
+            <li>✓ Instant approval</li>
+            <li>✓ Flexible repayment options</li>
+            <li>✓ Secure gold storage</li>
+          </ul>
+          <button class="btn-apply" onclick="openApplyModal('Gold Loan')">Apply Now</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Loan Calculator Section -->
+  <section class="loan-calculator">
+    <div class="container">
+      <h2>EMI Calculator</h2>
+      <p class="section-subtitle">Calculate your monthly installments</p>
+      
+      <div class="calculator-wrapper">
+        <div class="calculator-inputs">
+          <div class="input-group">
+            <label for="loanAmount">Loan Amount (₹)</label>
+            <input type="number" id="loanAmount" value="500000" min="10000" max="10000000" step="10000">
+            <input type="range" id="loanAmountSlider" value="500000" min="10000" max="10000000" step="10000">
+          </div>
+
+          <div class="input-group">
+            <label for="interestRate">Interest Rate (% p.a.)</label>
+            <input type="number" id="interestRate" value="8.5" min="1" max="20" step="0.1">
+            <input type="range" id="interestRateSlider" value="8.5" min="1" max="20" step="0.1">
+          </div>
+
+          <div class="input-group">
+            <label for="loanTenure">Loan Tenure (Years)</label>
+            <input type="number" id="loanTenure" value="5" min="1" max="30" step="1">
+            <input type="range" id="loanTenureSlider" value="5" min="1" max="30" step="1">
+          </div>
+
+          <button class="btn-calculate" onclick="calculateEMI()">Calculate EMI</button>
+        </div>
+
+        <div class="calculator-results">
+          <div class="result-card">
+            <h3>Monthly EMI</h3>
+            <p class="result-value" id="emiAmount">₹10,261</p>
+          </div>
+          <div class="result-card">
+            <h3>Total Interest</h3>
+            <p class="result-value" id="totalInterest">₹1,15,660</p>
+          </div>
+          <div class="result-card">
+            <h3>Total Amount</h3>
+            <p class="result-value" id="totalAmount">₹6,15,660</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Eligibility Section -->
+  <section class="eligibility-section">
+    <div class="container">
+      <h2>Eligibility Criteria</h2>
+      <div class="eligibility-grid">
+        <div class="eligibility-card">
+          <h3>📋 Documents Required</h3>
+          <ul>
+            <li>Identity Proof (NIN/Voter's card/Passport/Driver’s License/International Passport)</li>
+            <li>Address Proof</li>
+            <li>Income Proof (Salary earned)</li>
+            <li>Bank Statements (6 months)</li>
+            <li>Photographs</li>
+            <li>Signature Proof</li>
+            <li>Guarantor or Collateral</li>
+            <li>Credit History</li>
+          </ul>
+        </div>
+        <div class="eligibility-card">
+          <h3>✅ Basic Requirements</h3>
+          <ul>
+            <li>Age: 21-65 years</li>
+            <li>Minimum Income: ₦100,000/month</li>
+            <li>Employment: Salaried/Self-employed/Employers</li>
+            <li>Residence: Nigerian Citizen</li>
+            <li>Bank Account: Active account with any Nigerian bank</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="why-choose">
+    <div class="container">
+      <h2>Why Choose State Bank of Salem?</h2>
+      <div class="benefits-grid">
+        <div class="benefit-item">
+          <div class="benefit-icon">⚡</div>
+          <h3>Quick Approval</h3>
+          <p>Get your loan approved within 24-48 hours</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">💳</div>
+          <h3>Competitive Rates</h3>
+          <p>Best interest rates in the market</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">🔒</div>
+          <h3>Secure Process</h3>
+          <p>100% safe and transparent transactions</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">👥</div>
+          <h3>Expert Support</h3>
+          <p>Dedicated relationship managers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Application Modal -->
+  <div id="applyModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeApplyModal()">&times;</span>
+      <h2>Apply for <span id="loanType"></span></h2>
+      <form id="loanApplicationForm">
+        <div class="form-group">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" required>
+        </div>
+        <div class="form-group">
+          <label for="loanAmountApply">Loan Amount Required (₹) *</label>
+          <input type="number" id="loanAmountApply" required>
+        </div>
+        <div class="form-group">
+          <label for="employment">Employment Type *</label>
+          <select id="employment" required>
+            <option value="">Select</option>
+            <option value="salaried">Salaried</option>
+            <option value="self-employed">Self Employed</option>
+            <option value="business">Business Owner</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-submit">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Back to Home -->
+  <div class="back-home">
+    <a href="../index.html" class="btn-back">⬅ Back to Home</a>
+  </div>
+
+  <script src="loan.js"></script>
+</body>
+</html>

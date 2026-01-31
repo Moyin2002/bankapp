@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features & Services | State Bank of Salem</title>
+  <!-- <link rel="stylesheet" href="../css/style.css"> -->
+  <link rel="stylesheet" href="features.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="features-header">
+    <div class="container">
+      <h1>Features & Services</h1>
+      <p class="subtitle">Experience comprehensive banking solutions designed for your convenience</p>
+    </div>
+  </header>
+
+  <!-- Quick Access Services -->
+  <section class="quick-access">
+    <div class="container">
+      <h2>Quick Access Services</h2>
+      <p class="section-subtitle">Banking made simple and accessible</p>
+      
+      <div class="quick-grid">
+        <div class="quick-card" onclick="openServiceModal('Money Transfer')">
+          <div class="quick-icon">
+            <i class="fas fa-exchange-alt"></i>
+          </div>
+          <h3>Money Transfer</h3>
+          <p>Instant transfers to any bank account nationwide</p>
+          <button class="btn-quick">Transfer Now</button>
+        </div>
+
+        <div class="quick-card" onclick="openServiceModal('Bill Payment')">
+          <div class="quick-icon">
+            <i class="fas fa-file-invoice-dollar"></i>
+          </div>
+          <h3>Bill Payment</h3>
+          <p>Pay your utility bills, mobile recharge & more</p>
+          <button class="btn-quick">Pay Bills</button>
+        </div>
+
+        <div class="quick-card" onclick="openServiceModal('ATM/Debit Card')">
+          <div class="quick-icon">
+            <i class="fas fa-credit-card"></i>
+          </div>
+          <h3>ATM/Debit Card</h3>
+          <p>Access your money 24/7 at any ATM</p>
+          <button class="btn-quick">Apply Now</button>
+        </div>
+
+        <div class="quick-card" onclick="openServiceModal('Checkbook')">
+          <div class="quick-icon">
+            <i class="fas fa-book"></i>
+          </div>
+          <h3>Checkbook</h3>
+          <p>Request new checkbooks instantly online</p>
+          <button class="btn-quick">Request</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Digital Banking Section -->
+  <section class="digital-banking">
+    <div class="container">
+      <h2>Digital Banking Solutions</h2>
+      <p class="section-subtitle">Bank anytime, anywhere with our digital services</p>
+      
+      <div class="digital-grid">
+        <div class="digital-card">
+          <div class="digital-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Mobile Banking App</h3>
+          <p>Complete banking at your fingertips with our feature-rich mobile application</p>
+          <ul class="feature-list">
+            <li><i class="fas fa-check"></i> Check account balance & statements</li>
+            <li><i class="fas fa-check"></i> Fund transfers (IMPS/NEFT/RTGS)</li>
+            <li><i class="fas fa-check"></i> Bill payments & recharge</li>
+            <li><i class="fas fa-check"></i> Apply for loans & credit cards</li>
+            <li><i class="fas fa-check"></i> Block/unblock debit cards</li>
+            <li><i class="fas fa-check"></i> Locate nearest ATM/branch</li>
+          </ul>
+          <div class="app-buttons">
+            <a href="#" class="app-btn">
+              <i class="fab fa-apple"></i>
+              <div>
+                <small>Download on</small>
+                <strong>App Store</strong>
+              </div>
+            </a>
+            <a href="#" class="app-btn">
+              <i class="fab fa-google-play"></i>
+              <div>
+                <small>Get it on</small>
+                <strong>Google Play</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="digital-card">
+          <div class="digital-icon">
+            <i class="fas fa-laptop"></i>
+          </div>
+          <h3>Internet Banking</h3>
+          <p>Secure online banking from the comfort of your home or office</p>
+          <ul class="feature-list">
+            <li><i class="fas fa-check"></i> 24/7 account access</li>
+            <li><i class="fas fa-check"></i> Download statements & tax certificates</li>
+            <li><i class="fas fa-check"></i> Open fixed deposits online</li>
+            <li><i class="fas fa-check"></i> Manage beneficiaries</li>
+            <li><i class="fas fa-check"></i> Set spending limits</li>
+            <li><i class="fas fa-check"></i> Track loan applications</li>
+          </ul>
+          <button class="btn-feature" onclick="openRegistrationModal('Internet Banking')">Register Now</button>
+        </div>
+
+        <div class="digital-card">
+          <div class="digital-icon">
+            <i class="fas fa-sms"></i>
+          </div>
+          <h3>SMS Banking</h3>
+          <p>Get instant updates and perform basic banking via SMS</p>
+          <ul class="feature-list">
+            <li><i class="fas fa-check"></i> Balance inquiry</li>
+            <li><i class="fas fa-check"></i> Mini statement</li>
+            <li><i class="fas fa-check"></i> Transaction alerts</li>
+            <li><i class="fas fa-check"></i> Block ATM card</li>
+            <li><i class="fas fa-check"></i> Cheque status inquiry</li>
+            <li><i class="fas fa-check"></i> Easy activation</li>
+          </ul>
+          <button class="btn-feature" onclick="openRegistrationModal('SMS Banking')">Activate SMS</button>
+        </div>
+
+        <div class="digital-card">
+          <div class="digital-icon">
+            <i class="fas fa-comment-dots"></i>
+          </div>
+          <h3>WhatsApp Banking</h3>
+          <p>Bank through WhatsApp with our AI-powered chatbot</p>
+          <ul class="feature-list">
+            <li><i class="fas fa-check"></i> Quick balance check</li>
+            <li><i class="fas fa-check"></i> Transaction history</li>
+            <li><i class="fas fa-check"></i> Branch/ATM locator</li>
+            <li><i class="fas fa-check"></i> Customer support</li>
+            <li><i class="fas fa-check"></i> Loan inquiries</li>
+            <li><i class="fas fa-check"></i> Secure & encrypted</li>
+          </ul>
+          <button class="btn-feature" onclick="window.open('https://wa.me/918001234567', '_blank')">Start Chat</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Account Types Section -->
+  <section class="account-types">
+    <div class="container">
+      <h2>Account Types</h2>
+      <p class="section-subtitle">Choose the perfect account for your needs</p>
+      
+      <div class="accounts-grid">
+        <div class="account-card">
+          <div class="account-header savings-header">
+            <i class="fas fa-piggy-bank"></i>
+            <h3>Savings Account</h3>
+          </div>
+          <div class="account-body">
+            <div class="interest-badge">4.0% Interest p.a.</div>
+            <ul>
+              <li>Zero minimum balance option available</li>
+              <li>Free debit card</li>
+              <li>Free checkbook</li>
+              <li>Online & mobile banking</li>
+              <li>Unlimited ATM transactions</li>
+              <li>Auto sweep facility</li>
+              <li>Nomination facility</li>
+            </ul>
+            <button class="btn-account" onclick="openAccountTypeModal('Savings Account')">Open Account</button>
+          </div>
+        </div>
+
+        <div class="account-card">
+          <div class="account-header current-header">
+            <i class="fas fa-briefcase"></i>
+            <h3>Current Account</h3>
+          </div>
+          <div class="account-body">
+            <div class="interest-badge">No Interest</div>
+            <ul>
+              <li>Unlimited transactions</li>
+              <li>Overdraft facility available</li>
+              <li>Free checkbook (50 leaves)</li>
+              <li>Demand draft facility</li>
+              <li>Cash management services</li>
+              <li>Trade finance services</li>
+              <li>Perfect for businesses</li>
+            </ul>
+            <button class="btn-account" onclick="openAccountTypeModal('Current Account')">Open Account</button>
+          </div>
+        </div>
+
+        <div class="account-card">
+          <div class="account-header salary-header">
+            <i class="fas fa-user-tie"></i>
+            <h3>Salary Account</h3>
+          </div>
+          <div class="account-body">
+            <div class="interest-badge">4.0% Interest p.a.</div>
+            <ul>
+              <li>Zero minimum balance</li>
+              <li>Preferential interest rates</li>
+              <li>Free unlimited ATM transactions</li>
+              <li>Pre-approved personal loans</li>
+              <li>Insurance benefits</li>
+              <li>Exclusive offers & discounts</li>
+              <li>Priority customer service</li>
+            </ul>
+            <button class="btn-account" onclick="openAccountTypeModal('Salary Account')">Open Account</button>
+          </div>
+        </div>
+
+        <div class="account-card">
+          <div class="account-header fixed-header">
+            <i class="fas fa-coins"></i>
+            <h3>Fixed Deposit</h3>
+          </div>
+          <div class="account-body">
+            <div class="interest-badge">Up to 7.5% p.a.</div>
+            <ul>
+              <li>Flexible tenure (7 days to 10 years)</li>
+              <li>Competitive interest rates</li>
+              <li>Loan against FD facility</li>
+              <li>Auto-renewal option</li>
+              <li>Senior citizen benefits</li>
+              <li>Premature withdrawal allowed</li>
+              <li>Tax-saving FD available</li>
+            </ul>
+            <button class="btn-account" onclick="openAccountTypeModal('Fixed Deposit')">Open FD</button>
+          </div>
+        </div>
+
+        <div class="account-card">
+          <div class="account-header recurring-header">
+            <i class="fas fa-calendar-check"></i>
+            <h3>Recurring Deposit</h3>
+          </div>
+          <div class="account-body">
+            <div class="interest-badge">6.5% Interest p.a.</div>
+            <ul>
+              <li>Save monthly, earn more</li>
+              <li>Flexible monthly installments</li>
+              <li>Tenure: 6 months to 10 years</li>
+              <li>Loan facility available</li>
+              <li>Build savings discipline</li>
+              <li>Premature closure allowed</li>
+              <li>Auto-debit facility</li>
+            </ul>
+            <button class="btn-account" onclick="openAccountTypeModal('Recurring Deposit')">Start RD</button>
+          </div>
+        </div>
+
+        <div class="account-card">
+          <div class="account-header senior-header">
+            <i class="fas fa-user-clock"></i>
+            <h3>Senior Citizen Account</h3>
+          </div>
+          <div class="account-body">
+            <div class="interest-badge">4.5% Interest p.a.</div>
+            <ul>
+              <li>Higher interest rates</li>
+              <li>Free medical insurance</li>
+              <li>Free debit card & checkbook</li>
+              <li>Priority service at branches</li>
+              <li>Free locker facility</li>
+              <li>Special deposit schemes</li>
+              <li>Dedicated relationship manager</li>
+            </ul>
+            <button class="btn-account" onclick="openAccountTypeModal('Senior Citizen Account')">Open Account</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cards & Payment Solutions -->
+  <section class="cards-section">
+    <div class="container">
+      <h2>Cards & Payment Solutions</h2>
+      <p class="section-subtitle">Convenient and secure payment options</p>
+      
+      <div class="cards-grid">
+        <div class="card-product">
+          <div class="card-visual debit-visual">
+            <i class="fas fa-credit-card"></i>
+          </div>
+          <h3>Debit Cards</h3>
+          <div class="card-types">
+            <span class="card-badge">Classic</span>
+            <span class="card-badge">Gold</span>
+            <span class="card-badge">Platinum</span>
+          </div>
+          <ul class="card-features">
+            <li>Accepted worldwide</li>
+            <li>Contactless payments</li>
+            <li>Zero annual fees (Classic)</li>
+            <li>Cashback & rewards</li>
+            <li>Online shopping enabled</li>
+            <li>Insurance coverage</li>
+          </ul>
+          <button class="btn-card" onclick="openCardModal('Debit Card')">Apply Now</button>
+        </div>
+
+        <div class="card-product">
+          <div class="card-visual credit-visual">
+            <i class="fas fa-credit-card"></i>
+          </div>
+          <h3>Credit Cards</h3>
+          <div class="card-types">
+            <span class="card-badge">Silver</span>
+            <span class="card-badge">Gold</span>
+            <span class="card-badge">Platinum</span>
+          </div>
+          <ul class="card-features">
+            <li>Up to 50 days interest-free</li>
+            <li>Reward points on every purchase</li>
+            <li>Fuel surcharge waiver</li>
+            <li>Airport lounge access</li>
+            <li>EMI conversion facility</li>
+            <li>Complimentary insurance</li>
+          </ul>
+          <button class="btn-card" onclick="openCardModal('Credit Card')">Apply Now</button>
+        </div>
+
+        <div class="card-product">
+          <div class="card-visual prepaid-visual">
+            <i class="fas fa-money-check-alt"></i>
+          </div>
+          <h3>Prepaid Cards</h3>
+          <div class="card-types">
+            <span class="card-badge">Travel</span>
+            <span class="card-badge">Gift</span>
+            <span class="card-badge">Student</span>
+          </div>
+          <ul class="card-features">
+            <li>No bank account required</li>
+            <li>Load & reload anytime</li>
+            <li>Safe for online shopping</li>
+            <li>Perfect for gifting</li>
+            <li>Multi-currency options</li>
+            <li>Travel insurance included</li>
+          </ul>
+          <button class="btn-card" onclick="openCardModal('Prepaid Card')">Get Card</button>
+        </div>
+
+        <div class="card-product">
+          <div class="card-visual upi-visual">
+            <i class="fas fa-qrcode"></i>
+          </div>
+          <h3>UPI & Digital Payments</h3>
+          <div class="card-types">
+            <span class="card-badge">UPI</span>
+            <span class="card-badge">QR Code</span>
+            <span class="card-badge">E-Wallet</span>
+          </div>
+          <ul class="card-features">
+            <li>Instant money transfer</li>
+            <li>Scan & pay at merchants</li>
+            <li>24/7 availability</li>
+            <li>No transaction charges</li>
+            <li>Request money feature</li>
+            <li>Secure & encrypted</li>
+          </ul>
+          <button class="btn-card" onclick="openCardModal('UPI')">Activate UPI</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Investment Services -->
+  <section class="investment-services">
+    <div class="container">
+      <h2>Investment & Wealth Management</h2>
+      <p class="section-subtitle">Grow your wealth with our expert guidance</p>
+      
+      <div class="investment-grid">
+        <div class="investment-card">
+          <div class="investment-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>Mutual Funds</h3>
+          <p>Invest in diverse mutual fund schemes with expert recommendations</p>
+          <button class="btn-invest" onclick="openInvestmentModal('Mutual Funds')">Explore</button>
+        </div>
+
+        <div class="investment-card">
+          <div class="investment-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Insurance</h3>
+          <p>Life, health, and general insurance products for complete protection</p>
+          <button class="btn-invest" onclick="openInvestmentModal('Insurance')">Get Quote</button>
+        </div>
+
+        <div class="investment-card">
+          <div class="investment-icon">
+            <i class="fas fa-university"></i>
+          </div>
+          <h3>Bonds & Debentures</h3>
+          <p>Fixed-income securities with guaranteed returns</p>
+          <button class="btn-invest" onclick="openInvestmentModal('Bonds')">Invest Now</button>
+        </div>
+
+        <div class="investment-card">
+          <div class="investment-icon">
+            <i class="fas fa-landmark"></i>
+          </div>
+          <h3>Government Schemes</h3>
+          <p>PPF, NSC, Sukanya Samriddhi and other government-backed schemes</p>
+          <button class="btn-invest" onclick="openInvestmentModal('Government Schemes')">Learn More</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional Services -->
+  <section class="additional-services">
+    <div class="container">
+      <h2>Additional Banking Services</h2>
+      <p class="section-subtitle">Complete banking solutions under one roof</p>
+      
+      <div class="services-list">
+        <div class="service-item">
+          <div class="service-icon-small">
+            <i class="fas fa-key"></i>
+          </div>
+          <div class="service-content">
+            <h3>Locker Facility</h3>
+            <p>Secure storage for your valuable documents and jewellery. Available in small, medium, and large sizes.</p>
+          </div>
+          <button class="btn-service" onclick="openServiceRequest('Locker')">Book Now</button>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon-small">
+            <i class="fas fa-file-alt"></i>
+          </div>
+          <div class="service-content">
+            <h3>Demand Draft</h3>
+            <p>Safe and reliable mode of payment accepted across India. Available for any amount.</p>
+          </div>
+          <button class="btn-service" onclick="openServiceRequest('Demand Draft')">Request DD</button>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon-small">
+            <i class="fas fa-money-bill-wave"></i>
+          </div>
+          <div class="service-content">
+            <h3>Foreign Exchange</h3>
+            <p>Forex services for travel, education, and business. Competitive exchange rates.</p>
+          </div>
+          <button class="btn-service" onclick="openServiceRequest('Forex')">Exchange Now</button>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon-small">
+            <i class="fas fa-receipt"></i>
+          </div>
+          <div class="service-content">
+            <h3>Standing Instructions</h3>
+            <p>Automate recurring payments like rent, EMI, insurance premiums, and more.</p>
+          </div>
+          <button class="btn-service" onclick="openServiceRequest('Standing Instructions')">Set Up</button>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon-small">
+            <i class="fas fa-file-pdf"></i>
+          </div>
+          <div class="service-content">
+            <h3>E-Statements</h3>
+            <p>Receive monthly account statements directly to your email. Go paperless!</p>
+          </div>
+          <button class="btn-service" onclick="openServiceRequest('E-Statements')">Subscribe</button>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon-small">
+            <i class="fas fa-bell"></i>
+          </div>
+          <div class="service-content">
+            <h3>Alerts & Notifications</h3>
+            <p>Get instant SMS and email alerts for all transactions and account activities.</p>
+          </div>
+          <button class="btn-service" onclick="openServiceRequest('Alerts')">Activate</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Support Section -->
+  <section class="support-section">
+    <div class="container">
+      <h2>24/7 Customer Support</h2>
+      <p class="section-subtitle">We're here to help you anytime, anywhere</p>
+      
+      <div class="support-grid">
+        <div class="support-card">
+          <i class="fas fa-phone-alt"></i>
+          <h3>Phone Support</h3>
+          <p>Call our toll-free number</p>
+          <a href="tel:1800-123-4567" class="support-link">1800-123-4567</a>
+        </div>
+
+        <div class="support-card">
+          <i class="fas fa-envelope"></i>
+          <h3>Email Support</h3>
+          <p>Send us your queries</p>
+          <a href="mailto:support@salembank.com" class="support-link">support@salembank.com</a>
+        </div>
+
+        <div class="support-card">
+          <i class="fas fa-comments"></i>
+          <h3>Live Chat</h3>
+          <p>Chat with our executives</p>
+          <button class="support-link" onclick="alert('Live chat will open here')">Start Chat</button>
+        </div>
+
+        <div class="support-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <h3>Branch Locator</h3>
+          <p>Find nearest branch</p>
+          <button class="support-link" onclick="alert('Branch locator will open here')">Find Branch</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Request Modal -->
+  <div id="serviceModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeServiceModal()">&times;</span>
+      <h2 id="serviceTitle">Service Request</h2>
+      <p class="modal-subtitle">Fill in your details to access this service</p>
+      <form id="serviceForm" onsubmit="submitServiceForm(event)">
+        <div class="form-group">
+          <label for="serviceName">Full Name *</label>
+          <input type="text" id="serviceName" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="serviceEmail">Email *</label>
+          <input type="email" id="serviceEmail" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="servicePhone">Phone Number *</label>
+          <input type="tel" id="servicePhone" pattern="[0-9]{10}" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="serviceType">Service Type *</label>
+          <input type="text" id="serviceType" readonly>
+        </div>
+        
+        <div class="form-group">
+          <label for="serviceMessage">Additional Details</label>
+          <textarea id="serviceMessage" rows="4"></textarea>
+        </div>
+        
+        <button type="submit" class="btn-submit">Submit Request</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Success Modal -->
+  <div id="successModal" class="modal success-modal">
+    <div class="modal-content success-content">
+      <div class="success-icon">
+        <div class="checkmark-circle">
+          <div class="checkmark"></div>
+        </div>
+      </div>
+      <h2 id="successTitle">Request Submitted!</h2>
+      <p id="successMessage">Thank you for your interest. Our team will contact you shortly.</p>
+      <button class="btn-success-close" onclick="closeSuccessModal()">Close</button>
+    </div>
+  </div>
+
+  <!-- Back to Home -->
+  <div class="back-home">
+    <a href="../index.html" class="btn-back">⬅ Back to Home</a>
+  </div>
+
+  <script src="features.js"></script>
+</body>
+</html>
